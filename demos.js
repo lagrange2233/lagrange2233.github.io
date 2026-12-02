@@ -26,6 +26,18 @@ window.DEMOS = {
      索引页的三行筛选就是按这三个字段做的，漏了这条演示在筛选里会失踪。 */
   demos: [
     {
+      slug: "triangle-pile",
+      path: "demos/triangle-pile/",
+      title: "三角垛：第 $n$ 层有几个球，为什么是 $\\frac{n(n+1)}{2}$",
+      subtitle: "最上层 1 个，往下每层多一条边。拖动自由转视角、拉开「分层展开」，各层就分开摆好，一层层数出 $1,3,6,10,\\dots$；点「逐层生长」看它一层一层堆起来，合计 $S_n=\\frac{n(n+1)(n+2)}{6}$ 同步跳数",
+      topic: "数列",
+      grade: "高二",
+      book: "选择性必修二",
+      level: 2,
+      tags: ["三角垛", "三角形数", "四面体数", "数列的概念", "递推公式", "通项公式", "累加法", "a_n=n(n+1)/2", "杨辉", "详解九章算法", "商功", "分层", "计数"],
+      date: "2026-12-02"
+    },
+    {
       slug: "parabola-fixed-point",
       path: "demos/parabola-fixed-point/",
       title: "抛物线中 $OA\\perp OB$ 时，直线 $AB$ 恒过定点 $(2p,0)$",
