@@ -584,6 +584,7 @@
     function step(){
       if (!state.spin){ spinRaf = null; return; }
       state.az += 0.0055;
+      updateCam();          // 改了方位角必须重算投影基，否则画面纹丝不动
       draw();
       spinRaf = requestAnimationFrame(step);
     }
